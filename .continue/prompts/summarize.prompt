@@ -1,0 +1,31 @@
+name: summarize
+description: Generate a session log entry and _index.md updates — formatted for brain-update
+---
+Based on our conversation this session, generate exactly two sections with these exact headers:
+
+## 1. Session Log Entry
+
+You MUST use `-` for all bullet points, not `*`. You MUST keep all `###` subheadings exactly as shown below — do not remove or flatten them. All code and schemas MUST be in fenced code blocks with a language tag. Tables MUST be plain markdown tables, never inside fenced code blocks. Do not use Continue UI labels like "Run" or "Apply" in place of code fences. Use today's actual date, current time, and unix timestamp — format as YYYY-MM-DD HH:MM with unix in a <small> tag. Do not use template variables like {{date}}:
+
+## Session: YYYY-MM-DD HH:MM <small>unix: UNIX_TIMESTAMP</small>
+### What we worked on
+- 
+### Decisions made
+- (reference D-numbers if any)
+### Dead ends hit
+- (or "none")
+### State at end of session
+- 
+### Next priorities
+- 
+### Key artifacts
+Each artifact in its own fenced code block with a language tag. Add a plain text label line before each block. Leave a blank line between artifacts. If none, write: (none)
+
+## 2. _index.md diff
+
+List only fields that need to change. Format as:
+- **[field name]:** → [new value]
+
+If nothing needs to change, write: (no changes)
+
+Do not add any text before "## 1." or after the _index.md diff.

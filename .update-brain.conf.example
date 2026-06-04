@@ -1,0 +1,18 @@
+# .update-brain.conf
+# Per-project config for update-brain.sh
+# Copy to your project root, fill in values, then add to .gitignore
+#
+# Run `make init` to generate this automatically.
+
+# Windows username (used to build WSL paths to vault + Continue sessions)
+WIN_USER="your-username"
+
+# Project name (used for backup folder naming and display)
+PROJECT_NAME="MY_PROJECT"
+
+# Absolute WSL paths to your Obsidian vault files for this project
+VAULT_BASE="/mnt/c/Users/${WIN_USER}/Documents/obsidianVault/MyBrain/Projects/${PROJECT_NAME}"
+INDEX_FILE="${VAULT_BASE}/_index.md"
+SESSION_LOG_FILE="${VAULT_BASE}/session-log.md"
+DECISIONS_FILE="${VAULT_BASE}/decisions.md"
+DEAD_ENDS_FILE="${VAULT_BASE}/dead-ends.md"

@@ -1,0 +1,8 @@
+name: decisions
+description: Load the project decision log into context
+---
+Read the following decision log. Before suggesting any architectural or design changes, confirm whether a relevant decision already exists here.
+
+{{{ input }}}
+
+<file>./obsidian/decisions.md</file>

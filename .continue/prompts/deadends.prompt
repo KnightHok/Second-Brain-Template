@@ -1,0 +1,8 @@
+name: deadends
+description: Load the dead-ends log so we don't repeat failed approaches
+---
+Read the following dead-ends log. Do not suggest any approach that has already been attempted and failed here unless you have a specific reason why conditions have changed.
+
+{{{ input }}}
+
+<file>./obsidian/dead-ends.md</file>

@@ -1,0 +1,8 @@
+name: brain
+description: Load the project second brain index into context
+---
+Read the following project index and confirm you understand the current state of the project, open questions, and next priorities.
+
+{{{ input }}}
+
+<file>./obsidian/_index.md</file>

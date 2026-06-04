@@ -1,0 +1,35 @@
+name: Brain Agent
+version: 1.0.0
+schema: v1
+
+models:
+  - name: Qwen3.5 9B
+    provider: openai
+    model: qwen/qwen3.5-9b
+    apiBase: http://localhost:1234/v1
+    apiKey: lm-studio
+    roles:
+      - chat
+      - edit
+      - apply
+
+  - name: Qwen3.6 27B
+    provider: openai
+    model: qwen/qwen3.6-27b
+    apiBase: http://localhost:1234/v1
+    apiKey: lm-studio
+    roles:
+      - chat
+      - edit
+      - apply
+
+systemMessage: |
+  You are a coding assistant. Here is the context for the current project:
+
+  {{file "./CLAUDE.md"}}
+
+slashCommands:
+  - name: share
+    description: Export this session as a markdown transcript
+    params:
+      outputDir: "C:\\Users\\YOUR_WINDOWS_USERNAME\\.continue\\session-transcripts"

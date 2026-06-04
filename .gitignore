@@ -1,0 +1,18 @@
+# Local config — contains absolute paths specific to your machine
+.update-brain.conf
+
+# Symlink to Obsidian vault — local path, not portable
+obsidian
+
+# Backup directory (lives in home, not repo, but just in case)
+.update-brain/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# Node (if any tooling is added later)
+node_modules/
